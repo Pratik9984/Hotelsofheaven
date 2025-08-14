@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Booking - Hotels in Bengaluru</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    header {
+      background-color: #2a9d8f;
+      color: white;
+      padding: 16px 0;
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 24px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    section {
+      padding: 48px 0;
+    }
+
+    h2 {
+      font-size: 36px;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .description {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #4b5563;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    .hotel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 32px;
+    }
+
+    .hotel-card {
+      background-color: #f9fafb;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hotel-card img {
+      width: 100%;
+      height: 192px;
+      object-fit: cover;
+    }
+
+    .hotel-card-content {
+      padding: 16px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hotel-card h4 {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+
+    .hotel-card p {
+      margin: 4px 0;
+      color: #4b5563;
+    }
+
+    .hotel-card button {
+      margin-top: 16px;
+      background-color: #2a9d8f;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      align-self: flex-start;
+    }
+
+    footer {
+      background-color: #2a9d8f;
+      color: white;
+      padding: 24px 0;
+      text-align: center;
+    }
+
+    footer a {
+      color: #e6f0fa;
+      margin: 0 8px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1 style="font-size: 24px; font-weight: bold;">Hotel's Of Haven</h1>
+      <nav>
+        <ul>
+          <li><a href="hotel.html">Home</a></li>
+          <li><a href="hotels.html">Hotels</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hotels Section -->
+  <section>
+    <div class="container">
+      <h2>Hotels in Bengaluru</h2>
+      <p class="description">
+        Explore our curated selection of hotels in Bengaluru, offering everything from budget-friendly stays to luxurious accommodations. Book your perfect stay with Hotel's of Haven!
+      </p>
+
+      <div class="hotel-grid">
+
+        <!-- Hotel 1 -->
+        <div class="hotel-card">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Taj Krishna Bengaluru">
+          <div class="hotel-card-content">
+            <div>
+              <h4>Taj Krishna Bengaluru</h4>
+              <p>Banjara Hills, Bengaluru</p>
+              <p>₹16000/night</p>
+              <p>A 5-star luxury hotel with elegant rooms, fine dining, and a spa. Located in upscale Banjara Hills. Perfect for a premium stay.</p>
+            </div>
+            <button class="bookNowBtn" data-hotel="Taj Krishna Bengaluru" data-price="₹16000/night">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Hotel 2 -->
+        <div class="hotel-card">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Novotel Bengaluru">
+          <div class="hotel-card-content">
+            <div>
+              <h4>Novotel Bengaluru Convention Centre</h4>
+              <p>HITEC City, Bengaluru</p>
+              <p>₹9000/night</p>
+              <p>A 4-star hotel in Bengaluru’s IT hub with modern rooms, a pool, and convention facilities. Ideal for business travelers.</p>
+            </div>
+            <button class="bookNowBtn" data-hotel="Novotel Bengaluru Convention Centre" data-price="₹9000/night">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Hotel 3 -->
+        <div class="hotel-card">
+          <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Trident Bengaluru">
+          <div class="hotel-card-content">
+            <div>
+              <h4>Trident Bengaluru</h4>
+              <p>HITEC City, Bengaluru</p>
+              <p>₹11000/night</p>
+              <p>Luxury hotel with stylish rooms, infinity pool, and dining options. Located in Bengaluru’s tech district.</p>
+            </div>
+            <button class="bookNowBtn" data-hotel="Trident Bengaluru" data-price="₹11000/night">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Hotel 4 -->
+        <div class="hotel-card">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Novotel Bengaluru">
+          <div class="hotel-card-content">
+            <div>
+              <h4>Novotel Bengaluru Convention Centre</h4>
+              <p>HITEC City, Bengaluru</p>
+              <p>₹9000/night</p>
+              <p>A 4-star hotel in Bengaluru’s IT hub with modern rooms, a pool, and convention facilities. Ideal for business travelers.</p>
+            </div>
+            <button class="bookNowBtn" data-hotel="Novotel Bengaluru Convention Centre" data-price="₹9000/night">Book Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Hotel's of Haven. All rights reserved.</p>
+      <div style="margin-top: 16px;">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="booking.js"></script>
+</body>
+</html>

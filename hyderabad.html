@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Hotel Booking - Hotels in Hyderabad</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0;">
+
+    <!-- Header -->
+    <header style="background-color: #2a9d8f; color: white; padding: 16px;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 16px;">
+            <h1 style="font-size: 24px; font-weight: bold;">Hotel's Of Haven</h1>
+            <nav>
+                <ul style="list-style: none; display: flex; gap: 24px; margin: 0; padding: 0;">
+                    <li><a href="hotel.html" style="color: white; text-decoration: none; font-size: 16px;">Home</a></li>
+                    <li><a href="hotels.html" style="color: white; text-decoration: none; font-size: 16px;">Hotels</a></li>
+                    <li><a href="about.html" style="color: white; text-decoration: none; font-size: 16px;">About</a></li>
+                    <li><a href="contact.html" style="color: white; text-decoration: none; font-size: 16px;">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hotels Section -->
+    <section style="padding: 48px 0;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 16px;">
+            <h2 style="font-size: 36px; font-weight: bold; text-align: center; margin-bottom: 24px;">Hotels in Hyderabad</h2>
+            <p style="font-size: 16px; line-height: 1.6; color: #4b5563; margin-bottom: 32px; text-align: center;">
+                Explore our curated selection of hotels in Hyderabad, offering everything from budget-friendly stays to luxurious accommodations. Book your perfect stay with Hotel Haven!
+            </p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px;">
+                <!-- Hotel 1 -->
+                <div style="background-color: #f9fafb; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border-radius: 8px; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                         alt="Taj Krishna Hyderabad"
+                         style="width: 100%; height: 192px; object-fit: cover;" />
+                    <div style="padding: 16px;">
+                        <h4 style="font-size: 20px; font-weight: bold;">Taj Krishna Hyderabad</h4>
+                        <p style="color: #4b5563;">Banjara Hills, Hyderabad</p>
+                        <p style="margin: 8px 0;">₹16000/night</p>
+                        <p style="font-size: 14px; color: #4b5563; margin-bottom: 16px;">
+                            A 5-star luxury hotel with elegant rooms, fine dining, and a spa, located in the upscale Banjara Hills area. Perfect for a premium stay.
+                        </p>
+                        <button class="book-btn"
+                                data-hotel="Taj Krishna Hyderabad"
+                                data-price="₹16000/night"
+                                style="background-color: #2a9d8f; color: white; padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer;">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hotel 2 -->
+                <div style="background-color: #f9fafb; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border-radius: 8px; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                         alt="Novotel Hyderabad Convention Centre"
+                         style="width: 100%; height: 192px; object-fit: cover;" />
+                    <div style="padding: 16px;">
+                        <h4 style="font-size: 20px; font-weight: bold;">Novotel Hyderabad Convention Centre</h4>
+                        <p style="color: #4b5563;">HITEC City, Hyderabad</p>
+                        <p style="margin: 8px 0;">₹9000/night</p>
+                        <p style="font-size: 14px; color: #4b5563; margin-bottom: 16px;">
+                            A 4-star hotel in Hyderabad’s IT hub, offering modern rooms, a pool, and convention facilities. Ideal for business travelers.
+                        </p>
+                        <button class="book-btn"
+                                data-hotel="Novotel Hyderabad Convention Centre"
+                                data-price="₹9000/night"
+                                style="background-color: #2a9d8f; color: white; padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer;">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hotel 3 -->
+                <div style="background-color: #f9fafb; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border-radius: 8px; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                         alt="Trident Hyderabad"
+                         style="width: 100%; height: 192px; object-fit: cover;" />
+                    <div style="padding: 16px;">
+                        <h4 style="font-size: 20px; font-weight: bold;">Trident Hyderabad</h4>
+                        <p style="color: #4b5563;">HITEC City, Hyderabad</p>
+                        <p style="margin: 8px 0;">₹11000/night</p>
+                        <p style="font-size: 14px; color: #4b5563; margin-bottom: 16px;">
+                            A luxury hotel with stylish rooms, an infinity pool, and multiple dining options, located in the heart of Hyderabad’s tech district.
+                        </p>
+                        <button class="book-btn"
+                                data-hotel="Trident Hyderabad"
+                                data-price="₹11000/night"
+                                style="background-color: #2a9d8f; color: white; padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer;">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hotel 4 (Repeated Entry) -->
+                <div style="background-color: #f9fafb; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border-radius: 8px; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                         alt="Novotel Hyderabad Convention Centre"
+                         style="width: 100%; height: 192px; object-fit: cover;" />
+                    <div style="padding: 16px;">
+                        <h4 style="font-size: 20px; font-weight: bold;">Novotel Hyderabad Convention Centre</h4>
+                        <p style="color: #4b5563;">HITEC City, Hyderabad</p>
+                        <p style="margin: 8px 0;">₹9000/night</p>
+                        <p style="font-size: 14px; color: #4b5563; margin-bottom: 16px;">
+                            A 4-star hotel in Hyderabad’s IT hub, offering modern rooms, a pool, and convention facilities. Ideal for business travelers.
+                        </p>
+                        <button class="book-btn"
+                                data-hotel="Novotel Hyderabad Convention Centre"
+                                data-price="₹9000/night"
+                                style="background-color: #2a9d8f; color: white; padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer;">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: #2a9d8f; color: white; padding: 24px;">
+        <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+            <p style="margin: 0;">© 2025 Hotel's of Haven. All rights reserved.</p>
+            <div style="margin-top: 16px;">
+                <a href="privacy.html" style="color: #e6f0fa; margin: 0 8px; text-decoration: none;">Privacy Policy</a>
+                <a href="terms.html" style="color: #e6f0fa; margin: 0 8px; text-decoration: none;">Terms of Service</a>
+                <a href="contact.html" style="color: #e6f0fa; margin: 0 8px; text-decoration: none;">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Button Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const bookBtns = document.querySelectorAll('.book-btn');
+            bookBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const hotelName = encodeURIComponent(btn.getAttribute('data-hotel'));
+                    const hotelPrice = encodeURIComponent(btn.getAttribute('data-price'));
+                    window.location.href = `booking.html?hotel=${hotelName}&price=${hotelPrice}`;
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Booking - Book Your Stay</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f4f8;
+    }
+    header, footer {
+      background-color: #2a9d8f;
+      color: white;
+      padding: 16px;
+      text-align: center;
+    }
+    header nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    header nav ul li a, footer a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    section > div {
+      max-width: 600px;
+      margin: auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #333;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    button.submitBookingBtn {
+      background-color: #2a9d8f;
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+    }
+    button:hover {
+      background-color: #24897c;
+    }
+    footer div a {
+      margin: 0 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Hotel's Of Haven</h1>
+      <nav>
+        <ul>
+          <li><a href="hotel.html">Home</a></li>
+          <li><a href="hotels.html">Hotels</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div>
+      <h2>Book Your Stay</h2>
+      <p>Fill in the details below to reserve your room at your chosen hotel.</p>
+
+      <div>
+        <label for="hotelName">Hotel Name</label>
+        <input type="text" id="hotelName" readonly />
+
+        <label for="hotelPrice">Price per Night</label>
+        <input type="text" id="hotelPrice" readonly />
+
+        <label for="checkin">Check-in Date</label>
+        <input type="date" id="checkin" required />
+
+        <label for="checkout">Check-out Date</label>
+        <input type="date" id="checkout" required />
+
+        <label for="guests">Number of Guests</label>
+        <input type="number" id="guests" min="1" required />
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" readonly required />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required />
+
+        <button class="submitBookingBtn">Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <p>© 2025 Hotel's of Haven. All rights reserved.</p>
+      <div>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // ✅ Redirect if user not logged in
+      const loggedInEmail = localStorage.getItem("userEmail");
+      if (!loggedInEmail) {
+        alert("Please log in to book a hotel.");
+        window.location.href = "login.html";
+        return;
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const hotelName = params.get('hotel') ? decodeURIComponent(params.get('hotel')) : 'Not selected';
+
+      const hotelPrices = {
+        "Royal Palace": "₹15000/night",
+        "Blue-Ocean Resort": "₹3900/night",
+        "Sahyadri Hotel": "₹2800/night",
+        "JW Marriott": "₹12000/night",
+        "The Grand Hotel": "₹8000/night",
+        "Mountain View Inn": "₹4500/night",
+        "City Center Suites": "₹6000/night",
+        "Beachside Retreat": "₹7000/night",
+        "Heritage Lodge": "₹5000/night",
+        "Desert Oasis": "₹4000/night",
+        "Ibis Pune Hinjewadi": "₹3566/night",
+        "Conarad Pune": "₹10000/night",
+        "Novotel Pune": "₹6000/night",
+        "The Taj Mahal Palace": "₹18000/night",
+        "Sofitel Mumbai BKC": "₹12000/night",
+        "Grand Hyatt Mumbai": "₹10000/night",
+        "Hotel Bawa International": "₹4500/night",
+        "The Oberoi New Delhi": "₹22000/night",
+        "Taj Palace New Delhi": "₹14000/night",
+        "The Leela Palace New Delhi": "₹18000/night",
+        "Hotel City Star": "₹3500/night"
+      };
+
+      const hotelPrice = hotelPrices[hotelName] || 'Not available';
+
+      document.getElementById('hotelName').value = hotelName;
+      document.getElementById('hotelPrice').value = hotelPrice;
+
+      // ✅ Set email from login
+      const emailInput = document.getElementById('email');
+      emailInput.value = loggedInEmail;
+      emailInput.readOnly = true;
+
+      document.querySelector('.submitBookingBtn').addEventListener('click', function (event) {
+        event.preventDefault();
+
+        const checkin = document.getElementById('checkin').value;
+        const checkout = document.getElementById('checkout').value;
+        const guests = document.getElementById('guests').value;
+        const name = document.getElementById('name').value;
+        const email = emailInput.value;
+        const phone = document.getElementById('phone').value;
+
+        if (!checkin || !checkout || !guests || !name || !email || !phone) {
+          alert('Please fill in all required fields.');
+          return;
+        }
+
+        const checkinDate = new Date(checkin);
+        const checkoutDate = new Date(checkout);
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+
+        if (checkinDate < today) {
+          alert('Check-in date cannot be in the past.');
+          return;
+        }
+
+        if (checkoutDate <= checkinDate) {
+          alert('Check-out date must be after check-in date.');
+          return;
+        }
+
+        const nights = (checkoutDate - checkinDate) / (1000 * 60 * 60 * 24);
+        const pricePerNight = parseFloat(hotelPrice.replace(/[₹,/night]/g, '')) || 0;
+        const totalPrice = pricePerNight * nights;
+
+        const bookingData = {
+          hotel: hotelName,
+          checkin,
+          checkout,
+          guests,
+          name,
+          email,
+          phone,
+          totalPrice: totalPrice.toFixed(2),
+          nights
+        };
+
+        fetch("http://localhost:5000/submit_booking", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(bookingData)
+        })
+        .then(res => res.json())
+        .then(data => {
+          if (data.status === "success") {
+            sessionStorage.setItem("bookingData", JSON.stringify(bookingData));
+            window.location.href = "confirmation.html";
+          } else {
+            alert("Error: " + data.message);
+          }
+        })
+        .catch(err => alert("Server error: " + err));
+      });
+    });
+  </script>
+</body>
+</html>

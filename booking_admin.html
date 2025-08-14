@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking Admin Panel</title>
+    <style>
+        table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f4f4f4; }
+    </style>
+</head>
+<body>
+    <h1>Booking Records</h1>
+    <table id="bookingTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Hotel</th>
+                <th>Check-in</th>
+                <th>Check-out</th>
+                <th>Guests</th>
+                <th>Nights</th>
+                <th>Total Price</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script>
+        fetch("http://127.0.0.1:5000/bookingadmin")
+            .then(res => res.json())
+            .then(data => {
+                if (data.status === "success") {
+                    let tbody = document.querySelector("#bookingTable tbody");
+                    tbody.innerHTML = "";
+                    data.bookings.forEach(b => {
+                        let row = `<tr>
+                            <td>${b.id}</td>
+                            <td>${b.name}</td>
+                            <td>${b.email}</td>
+                            <td>${b.hotel}</td>
+                            <td>${b.checkin}</td>
+                            <td>${b.checkout}</td>
+                            <td>${b.guests}</td>
+                            <td>${b.nights}</td>
+                            <td>${b.totalPrice}</td>
+                        </tr>`;
+                        tbody.innerHTML += row;
+                    });
+                } else {
+                    alert("Error loading bookings");
+                }
+            })
+            .catch(err => console.error(err));
+    </script>
+</body>
+</html>

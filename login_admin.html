@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Admin Panel</title>
+    <style>
+        table { border-collapse: collapse; width: 50%; margin-top: 20px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f4f4f4; }
+    </style>
+</head>
+<body>
+    <h1>Registered Users</h1>
+    <table id="userTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script>
+        fetch("http://127.0.0.1:5000/loginadmin")
+            .then(res => res.json())
+            .then(data => {
+                if (data.status === "success") {
+                    let tbody = document.querySelector("#userTable tbody");
+                    tbody.innerHTML = "";
+                    data.users.forEach(u => {
+                        let row = `<tr>
+                            <td>${u.id}</td>
+                            <td>${u.email}</td>
+                        </tr>`;
+                        tbody.innerHTML += row;
+                    });
+                } else {
+                    alert("Error loading users");
+                }
+            })
+            .catch(err => console.error(err));
+    </script>
+</body>
+</html>

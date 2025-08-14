@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Booking - Hotels in Kolkata</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0;">
+
+  <!-- Header -->
+  <header style="background-color: #2a9d8f; color: white; padding: 16px;">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 16px;">
+      <h1 style="font-size: 24px; font-weight: bold;">Hotel's Of Haven</h1>
+      <nav>
+        <ul style="list-style: none; display: flex; gap: 24px; margin: 0; padding: 0;">
+          <li><a href="hotel.html" style="color: white; text-decoration: none; font-size: 16px;">Home</a></li>
+          <li><a href="hotels.html" style="color: white; text-decoration: none; font-size: 16px;">Hotels</a></li>
+          <li><a href="about.html" style="color: white; text-decoration: none; font-size: 16px;">About</a></li>
+          <li><a href="contact.html" style="color: white; text-decoration: none; font-size: 16px;">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <section style="padding: 48px 0;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 16px;">
+      <h2 style="font-size: 36px; font-weight: bold; text-align: center; margin-bottom: 24px;">Hotels in Kolkata</h2>
+      <p style="font-size: 16px; line-height: 1.6; color: #4b5563; margin-bottom: 32px; text-align: center;">
+        Explore our curated selection of hotels in Kolkata, offering everything from budget-friendly stays to luxurious accommodations. Book your perfect stay with Hotel Haven!
+      </p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px;">
+
+        <!-- The Oberoi Grand Kolkata -->
+        <div style="background-color: #f9fafb; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border-radius: 8px; overflow: hidden;">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="The Oberoi Grand Kolkata" style="width: 100%; height: 192px; object-fit: cover;">
+          <div style="padding: 16px;">
+            <h4 style="font-size: 20px; font-weight: bold;">The Oberoi Grand Kolkata</h4>
+            <p style="color: #4b5563;">Chowringhee, Kolkata</p>
+            <p style="margin: 8px 0;">₹18000/night</p>
+            <p style="font-size: 14px; color: #4b5563; margin-bottom: 16px;">A 5-star heritage hotel with colonial charm, luxurious rooms, a spa, and fine dining, located in the heart of Kolkata.</p>
+            <button class="book-btn" data-hotel="The Oberoi Grand Kolkata" data-price="₹18000/night" style="background-color: #2a9d8f; color: white; padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer;">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Taj Bengal Kolkata -->
+        <div style="background-color: #f9fafb; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border-radius: 8px; overflow: hidden;">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Taj Bengal Kolkata" style="width: 100%; height: 192px; object-fit: cover;">
+          <div style="padding: 16px;">
+            <h4 style="font-size: 20px; font-weight: bold;">Taj Bengal Kolkata</h4>
+            <p style="color: #4b5563;">Alipore, Kolkata</p>
+            <p style="margin: 8px 0;">₹15000/night</p>
+            <p style="font-size: 14px; color: #4b5563; margin-bottom: 16px;">A luxury hotel with elegant rooms, multiple dining options, and a pool, offering a serene stay in central Kolkata.</p>
+            <button class="book-btn" data-hotel="Taj Bengal Kolkata" data-price="₹15000/night" style="background-color: #2a9d8f; color: white; padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer;">Book Now</button>
+          </div>
+        </div>
+
+        <!-- JW Marriott Hotel Kolkata -->
+        <div style="background-color: #f9fafb; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border-radius: 8px; overflow: hidden;">
+          <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="JW Marriott Hotel Kolkata" style="width: 100%; height: 192px; object-fit: cover;">
+          <div style="padding: 16px;">
+            <h4 style="font-size: 20px; font-weight: bold;">JW Marriott Hotel Kolkata</h4>
+            <p style="color: #4b5563;">Science City Area, Kolkata</p>
+            <p style="margin: 8px 0;">₹16000/night</p>
+            <p style="font-size: 14px; color: #4b5563; margin-bottom: 16px;">A modern 5-star hotel with stylish rooms, a rooftop pool, and excellent dining options, perfect for a luxurious stay.</p>
+            <button class="book-btn" data-hotel="JW Marriott Hotel Kolkata" data-price="₹16000/night" style="background-color: #2a9d8f; color: white; padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer;">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Hotel Hindusthan International -->
+        <div style="background-color: #f9fafb; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); border-radius: 8px; overflow: hidden;">
+          <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Hotel Hindusthan International" style="width: 100%; height: 192px; object-fit: cover;">
+          <div style="padding: 16px;">
+            <h4 style="font-size: 20px; font-weight: bold;">Hotel Hindusthan International</h4>
+            <p style="color: #4b5563;">AJC Bose Road, Kolkata</p>
+            <p style="margin: 8px 0;">₹6000/night</p>
+            <p style="font-size: 14px; color: #4b5563; margin-bottom: 16px;">A 4-star hotel offering comfortable rooms, dining options, and easy access to Kolkata’s key attractions, ideal for budget-conscious travelers.</p>
+            <button class="book-btn" data-hotel="Hotel Hindusthan International" data-price="₹6000/night" style="background-color: #2a9d8f; color: white; padding: 8px 16px; border-radius: 4px; border: none; cursor: pointer;">Book Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color: #2a9d8f; color: white; padding: 24px;">
+    <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+      <p style="margin: 0;">© 2025 Hotel's of Haven. All rights reserved.</p>
+      <div style="margin-top: 16px;">
+        <a href="privacy.html" style="color: #e6f0fa; margin: 0 8px; text-decoration: none;">Privacy Policy</a>
+        <a href="terms.html" style="color: #e6f0fa; margin: 0 8px; text-decoration: none;">Terms of Service</a>
+        <a href="contact.html" style="color: #e6f0fa; margin: 0 8px; text-decoration: none;">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Button Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const bookBtns = document.querySelectorAll('.book-btn');
+      bookBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const hotelName = encodeURIComponent(btn.getAttribute('data-hotel'));
+          const hotelPrice = encodeURIComponent(btn.getAttribute('data-price'));
+          window.location.href = `booking.html?hotel=${hotelName}&price=${hotelPrice}`;
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
